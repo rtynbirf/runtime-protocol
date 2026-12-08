@@ -17,4 +17,4 @@ jobs:
       - name: report tested SHA
         run: echo "tested_sha=$(git rev-parse HEAD)"
       - name: run exact 17 acceptance tests (7 core + 10 contour)
-        run: python3 -m unittest -v test_runtime_protocol test_reconciliation.TestHoldWhenInBudget test_reconciliation.TestClosedLoop test_reconciliation.TestInvariants test_reconciliation.TestAdaptiveRate
+        run: python3 -m unittest -v test_runtime_protocol test_reconciliation.TestHoldWhenInBudget test_reconciliation.TestClosedLoop test_reconciliation.TestInvariants test_reconciliation.TestAdaptiveRate test_reconciliation.TestSwarmEmergence
