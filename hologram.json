@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "runtime-protocol",
@@ -394,9 +394,27 @@
  ],
  "flesh": [
   {
+   "name": "disciplina-myshleniya",
+   "desc": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именованных запретов, дыр 0). Голова=свёртка SHA-256 журнала. Реес",
+   "lang": "HTML",
+   "cluster": ""
+  },
+  {
+   "name": "ekspozicii",
+   "desc": "КНИГА ЭКСПОЗИЦИЙ",
+   "lang": "HTML",
+   "cluster": ""
+  },
+  {
    "name": "kb",
    "desc": "Знания дома: канон-тексты, гайды, досье — место по канону §4",
    "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "phoenix-engine",
+   "desc": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО",
+   "lang": "HTML",
    "cluster": ""
   },
   {
@@ -404,6 +422,12 @@
    "desc": "Закон Сохранения Целостности (PID — Process-Invariant Dynamics): канон ЗСЦ дословно + исполнимая верификация (Нётер flat/U(1) = ДЕРЖИТСЯ, Маделунг 4/4, CBF-демо) + ревизия второго исполнителя · тело д",
    "lang": "Python",
    "cluster": ""
+  },
+  {
+   "name": "polymath-gen",
+   "desc": "ПОЛИМАТ-ГЕН: автономный медиа-агент — задание человека -> промпт -> изображение/видео -> самокритика -> доработка. LLM-мозг + open-source руки (ComfyUI/FLUX/Wan2.2)",
+   "lang": "Python",
+   "cluster": "AGENTS"
   },
   {
    "name": "uace-pml",
